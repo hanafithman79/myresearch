@@ -1,1 +1,14 @@
 [family] LR C=0.3: CV acc 0.6041±0.0102
+[family] LR C=1: CV acc 0.6053±0.0115
+[family] LGBM l8 lr.05 n150: CV acc 0.5816±0.0064
+[family] LGBM l15 lr.03 n250: CV acc 0.5972±0.0077
+[family] CatBoost d4 lr.15: CV acc 0.6171±0.0127
+[family] CatBoost d5 lr.1: CV acc 0.6136±0.0134
+[family] RANK CatBoost d4 lr.15: 0.6171±0.0127 F1 0.5467 bal 0.5145
+[family] RANK BLEND CatBoost d4 lr.15+LR C=0.3: 0.6164±0.0125 F1 0.5367 bal 0.4985
+[family] RANK BLEND CatBoost d4 lr.15+CatBoost d5 lr.1: 0.6163±0.0142 F1 0.5447 bal 0.5143
+[family] RANK BLEND CatBoost d5 lr.1+LR C=0.3: 0.6161±0.0130 F1 0.5357 bal 0.4996
+[family] RANK BLEND CatBoost d5 lr.1+LR C=1: 0.6155±0.0125 F1 0.5394 bal 0.5055
+[family] RANK BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=1: 0.6154±0.0124 F1 0.5399 bal 0.5062
+[family] RANK BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=0.3: 0.6151±0.0117 F1 0.5364 bal 0.5023
+[family] RANK BLEND CatBoost d4 lr.15+LR C=1: 0.6141±0.0122 F1 0.5390 bal 0.5045
