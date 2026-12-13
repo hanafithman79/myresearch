@@ -1,0 +1,11 @@
+True,Predicted,Errors
+Civil,Industrial,192
+Industrial,Civil,155
+Mechanical,Industrial,85
+Mechanical,Civil,70
+Electronic,Industrial,59
+Electronic,Civil,46
+Industrial,Chemical,46
+Chemical,Industrial,43
+Civil,Chemical,31
+Electric,Industrial,30

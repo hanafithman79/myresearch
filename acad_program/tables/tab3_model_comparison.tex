@@ -1,0 +1,15 @@
+\begin{table}
+\caption{Five-fold grouped CV on the training portion (scenario B).}
+\label{tab:tab3_model_comparison}
+\begin{tabular}{lrrrr}
+\toprule
+Model & CV\_accuracy & CV\_acc\_SD & Macro\_F1 & Balanced\_acc \\
+\midrule
+CatBoost & 0.610 & 0.008 & 0.386 & 0.371 \\
+Logistic regression & 0.602 & 0.007 & 0.334 & 0.304 \\
+Random forest & 0.584 & 0.011 & 0.356 & 0.326 \\
+HistGradientBoosting & 0.502 & 0.060 & 0.232 & 0.306 \\
+Majority baseline & 0.428 & 0.000 & 0.031 & 0.052 \\
+\bottomrule
+\end{tabular}
+\end{table}

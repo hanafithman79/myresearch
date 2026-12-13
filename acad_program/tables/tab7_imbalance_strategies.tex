@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Imbalance strategies on the merged-family task (logistic regression; BRF for the last row).}
+\label{tab:tab7_imbalance_strategies}
+\begin{tabular}{lrrrrrr}
+\toprule
+Strategy & CV\_acc & CV\_acc\_SD & CV\_macroF1 & CV\_balanced\_acc & Test\_acc & Test\_macroF1 \\
+\midrule
+None (baseline) & 0.605 & 0.011 & 0.517 & 0.486 & 0.614 & 0.494 \\
+Class weights & 0.542 & 0.009 & 0.501 & 0.625 & 0.537 & 0.481 \\
+Weights + prior adjust. & 0.589 & 0.012 & 0.532 & 0.579 & 0.594 & 0.513 \\
+Oversample + Balanced RF & 0.542 & 0.013 & 0.516 & 0.543 & 0.543 & 0.467 \\
+\bottomrule
+\end{tabular}
+\end{table}
