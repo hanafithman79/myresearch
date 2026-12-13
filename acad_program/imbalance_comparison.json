@@ -1,0 +1,293 @@
+{
+ "cv": [
+  {
+   "experiment": "E0 baseline | LR",
+   "cv_acc": 0.6053995601451978,
+   "cv_acc_sd": 0.011164473036639576,
+   "cv_macro_f1": 0.5168832191551826,
+   "cv_macro_f1_sd": 0.015171520815711994,
+   "cv_bal_acc": 0.4861525769940413,
+   "recall": {
+    "Chemical": 0.58125,
+    "Civil/Geomatics": 0.6211849192100538,
+    "Electrical/Electronic": 0.28297872340425534,
+    "Industrial/Production": 0.7441054091539528,
+    "Mechanical/Aeronautical": 0.2948038176033934,
+    "Mechatronics/Automation": 0.3925925925925926
+   }
+  },
+  {
+   "experiment": "E1 merge+weights | LR",
+   "cv_acc": 0.5415462900251382,
+   "cv_acc_sd": 0.008907708344857584,
+   "cv_macro_f1": 0.5009913020905935,
+   "cv_macro_f1_sd": 0.006486701468051112,
+   "cv_bal_acc": 0.6247239490503607,
+   "recall": {
+    "Chemical": 0.80875,
+    "Civil/Geomatics": 0.547576301615799,
+    "Electrical/Electronic": 0.5531914893617021,
+    "Industrial/Production": 0.4704114655570966,
+    "Mechanical/Aeronautical": 0.5758218451749735,
+    "Mechatronics/Automation": 0.7925925925925926
+   }
+  },
+  {
+   "experiment": "E2 merge+weights+prior-adjust | LR",
+   "cv_acc": 0.588681221954183,
+   "cv_acc_sd": 0.011640499124002087,
+   "cv_macro_f1": 0.5318179716016596,
+   "cv_macro_f1_sd": 0.0099757309896124,
+   "cv_bal_acc": 0.5789939899802315,
+   "recall": {
+    "Chemical": 0.7275,
+    "Civil/Geomatics": 0.5895870736086176,
+    "Electrical/Electronic": 0.4297872340425532,
+    "Industrial/Production": 0.6181229773462783,
+    "Mechanical/Aeronautical": 0.4867444326617179,
+    "Mechatronics/Automation": 0.6222222222222222
+   },
+   "alphas_per_fold": [
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5
+   ]
+  },
+  {
+   "experiment": "(ref) baseline+prior-adjust | LR",
+   "cv_acc": 0.6073133090322432,
+   "cv_acc_sd": 0.01285677866146266,
+   "cv_macro_f1": 0.5387393770663355,
+   "cv_macro_f1_sd": 0.013650645310661168,
+   "cv_bal_acc": 0.5402425629666695,
+   "recall": {
+    "Chemical": 0.685,
+    "Civil/Geomatics": 0.6186714542190305,
+    "Electrical/Electronic": 0.3659574468085106,
+    "Industrial/Production": 0.6863153028201572,
+    "Mechanical/Aeronautical": 0.40402969247083775,
+    "Mechatronics/Automation": 0.48148148148148145
+   }
+  },
+  {
+   "experiment": "E0 baseline | LGBM",
+   "cv_acc": 0.5970386153959327,
+   "cv_acc_sd": 0.00781867501002696,
+   "cv_macro_f1": 0.47185492506274906,
+   "cv_macro_f1_sd": 0.021588371222803764,
+   "cv_bal_acc": 0.4375513142424044,
+   "recall": {
+    "Chemical": 0.56625,
+    "Civil/Geomatics": 0.5942549371633752,
+    "Electrical/Electronic": 0.1819148936170213,
+    "Industrial/Production": 0.7882570503929727,
+    "Mechanical/Aeronautical": 0.21314952279957583,
+    "Mechatronics/Automation": 0.2814814814814815
+   }
+  },
+  {
+   "experiment": "E1 merge+weights | LGBM",
+   "cv_acc": 0.5461787677470251,
+   "cv_acc_sd": 0.008075122458018138,
+   "cv_macro_f1": 0.499072865631139,
+   "cv_macro_f1_sd": 0.0043459700392143395,
+   "cv_bal_acc": 0.5944880712200761,
+   "recall": {
+    "Chemical": 0.8175,
+    "Civil/Geomatics": 0.5324955116696589,
+    "Electrical/Electronic": 0.48829787234042554,
+    "Industrial/Production": 0.5147942672214517,
+    "Mechanical/Aeronautical": 0.5397667020148462,
+    "Mechatronics/Automation": 0.674074074074074
+   }
+  },
+  {
+   "experiment": "E2 merge+weights+prior-adjust | LGBM",
+   "cv_acc": 0.5743796499932777,
+   "cv_acc_sd": 0.010335590011409464,
+   "cv_macro_f1": 0.5226902831895118,
+   "cv_macro_f1_sd": 0.0038110408565165126,
+   "cv_bal_acc": 0.5659020330492756,
+   "recall": {
+    "Chemical": 0.785,
+    "Civil/Geomatics": 0.5730700179533214,
+    "Electrical/Electronic": 0.42340425531914894,
+    "Industrial/Production": 0.5917706888580675,
+    "Mechanical/Aeronautical": 0.4740190880169671,
+    "Mechatronics/Automation": 0.5481481481481482
+   },
+   "alphas_per_fold": [
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.25
+   ]
+  },
+  {
+   "experiment": "(ref) baseline+prior-adjust | LGBM",
+   "cv_acc": 0.590593093721542,
+   "cv_acc_sd": 0.008000249578417409,
+   "cv_macro_f1": 0.5231851732755538,
+   "cv_macro_f1_sd": 0.01205465510653967,
+   "cv_bal_acc": 0.5557026595774485,
+   "recall": {
+    "Chemical": 0.7375,
+    "Civil/Geomatics": 0.5885098743267505,
+    "Electrical/Electronic": 0.3627659574468085,
+    "Industrial/Production": 0.6530282015718909,
+    "Mechanical/Aeronautical": 0.4146341463414634,
+    "Mechatronics/Automation": 0.5777777777777777
+   }
+  },
+  {
+   "experiment": "E3 oversample+BalancedRF | BRF",
+   "cv_acc": 0.542351878768508,
+   "cv_acc_sd": 0.013042496393991333,
+   "cv_macro_f1": 0.5162390812521627,
+   "cv_macro_f1_sd": 0.006481325630150674,
+   "cv_bal_acc": 0.5434566472526471,
+   "recall": {
+    "Chemical": 0.7225,
+    "Civil/Geomatics": 0.5026929982046678,
+    "Electrical/Electronic": 0.41914893617021276,
+    "Industrial/Production": 0.5815996301433195,
+    "Mechanical/Aeronautical": 0.44220572640509015,
+    "Mechatronics/Automation": 0.5925925925925926
+   }
+  }
+ ],
+ "test": {
+  "E0 baseline | LR": {
+   "acc": 0.6144238517324738,
+   "ci": [
+    0.5949479203845378,
+    0.633629371926704
+   ],
+   "macro_f1": 0.4939271881022702,
+   "bal_acc": 0.46473733474517925,
+   "recall": {
+    "Chemical": 0.61,
+    "Civil/Geomatics": 0.6235632183908046,
+    "Electrical/Electronic": 0.3162393162393162,
+    "Industrial/Production": 0.7615526802218114,
+    "Mechanical/Aeronautical": 0.2711864406779661,
+    "Mechatronics/Automation": 0.20588235294117646
+   }
+  },
+  "E1 merge+weights | LR": {
+   "acc": 0.5366639806607575,
+   "ci": [
+    0.5168113658049938,
+    0.5564299778695432
+   ],
+   "macro_f1": 0.48121616917766125,
+   "bal_acc": 0.5874337188732015,
+   "recall": {
+    "Chemical": 0.785,
+    "Civil/Geomatics": 0.5589080459770115,
+    "Electrical/Electronic": 0.5384615384615384,
+    "Industrial/Production": 0.46950092421441775,
+    "Mechanical/Aeronautical": 0.5550847457627118,
+    "Mechatronics/Automation": 0.6176470588235294
+   }
+  },
+  "E2 merge+weights+prior-adjust | LR": {
+   "acc": 0.5942788074133764,
+   "ci": [
+    0.5746577011505466,
+    0.6136771366570473
+   ],
+   "macro_f1": 0.5129844973346929,
+   "bal_acc": 0.55000799678436,
+   "recall": {
+    "Chemical": 0.745,
+    "Civil/Geomatics": 0.610632183908046,
+    "Electrical/Electronic": 0.45726495726495725,
+    "Industrial/Production": 0.621996303142329,
+    "Mechanical/Aeronautical": 0.4533898305084746,
+    "Mechatronics/Automation": 0.4117647058823529
+   }
+  },
+  "E0 baseline | LGBM": {
+   "acc": 0.6116035455278002,
+   "ci": [
+    0.5921052304429504,
+    0.6308381193389101
+   ],
+   "macro_f1": 0.4859300333730683,
+   "bal_acc": 0.44573197791490066,
+   "recall": {
+    "Chemical": 0.58,
+    "Civil/Geomatics": 0.5818965517241379,
+    "Electrical/Electronic": 0.23931623931623933,
+    "Industrial/Production": 0.8133086876155268,
+    "Mechanical/Aeronautical": 0.2245762711864407,
+    "Mechatronics/Automation": 0.23529411764705882
+   }
+  },
+  "E1 merge+weights | LGBM": {
+   "acc": 0.5386784850926672,
+   "ci": [
+    0.518829472533855,
+    0.5584361204225045
+   ],
+   "macro_f1": 0.4763495891089245,
+   "bal_acc": 0.574592142850639,
+   "recall": {
+    "Chemical": 0.81,
+    "Civil/Geomatics": 0.5301724137931034,
+    "Electrical/Electronic": 0.49572649572649574,
+    "Industrial/Production": 0.5064695009242144,
+    "Mechanical/Aeronautical": 0.5169491525423728,
+    "Mechatronics/Automation": 0.5882352941176471
+   }
+  },
+  "E2 merge+weights+prior-adjust | LGBM": {
+   "acc": 0.572119258662369,
+   "ci": [
+    0.5523773397852294,
+    0.5916907800133473
+   ],
+   "macro_f1": 0.49849696695861434,
+   "bal_acc": 0.5562288393941421,
+   "recall": {
+    "Chemical": 0.805,
+    "Civil/Geomatics": 0.5660919540229885,
+    "Electrical/Electronic": 0.47435897435897434,
+    "Industrial/Production": 0.5804066543438078,
+    "Mechanical/Aeronautical": 0.4703389830508475,
+    "Mechatronics/Automation": 0.4411764705882353
+   }
+  },
+  "E3 oversample+BalancedRF | BRF": {
+   "acc": 0.5427074939564867,
+   "ci": [
+    0.5228666518300166,
+    0.5624474395072403
+   ],
+   "macro_f1": 0.4670742659878908,
+   "bal_acc": 0.4894684361151101,
+   "recall": {
+    "Chemical": 0.725,
+    "Civil/Geomatics": 0.5086206896551724,
+    "Electrical/Electronic": 0.4444444444444444,
+    "Industrial/Production": 0.5914972273567468,
+    "Mechanical/Aeronautical": 0.4025423728813559,
+    "Mechatronics/Automation": 0.2647058823529412
+   }
+  }
+ },
+ "n_test": 2482,
+ "n_train": 9929,
+ "classes": [
+  "Chemical",
+  "Civil/Geomatics",
+  "Electrical/Electronic",
+  "Industrial/Production",
+  "Mechanical/Aeronautical",
+  "Mechatronics/Automation"
+ ]
+}

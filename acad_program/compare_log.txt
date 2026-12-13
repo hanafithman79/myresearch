@@ -1,0 +1,19 @@
+done LR
+done LGBM
+E0 baseline | LR                                     acc 0.6054±0.0112  macroF1 0.5169±0.0152  balacc 0.4862
+E1 merge+weights | LR                                acc 0.5415±0.0089  macroF1 0.5010±0.0065  balacc 0.6247
+E2 merge+weights+prior-adjust | LR                   acc 0.5887±0.0116  macroF1 0.5318±0.0100  balacc 0.5790
+(ref) baseline+prior-adjust | LR                     acc 0.6073±0.0129  macroF1 0.5387±0.0137  balacc 0.5402
+E0 baseline | LGBM                                   acc 0.5970±0.0078  macroF1 0.4719±0.0216  balacc 0.4376
+E1 merge+weights | LGBM                              acc 0.5462±0.0081  macroF1 0.4991±0.0043  balacc 0.5945
+E2 merge+weights+prior-adjust | LGBM                 acc 0.5744±0.0103  macroF1 0.5227±0.0038  balacc 0.5659
+(ref) baseline+prior-adjust | LGBM                   acc 0.5906±0.0080  macroF1 0.5232±0.0121  balacc 0.5557
+E3 oversample+BalancedRF | BRF                       acc 0.5424±0.0130  macroF1 0.5162±0.0065  balacc 0.5435
+TEST E0 baseline | LR                                     acc 0.6144 [0.595,0.634] macroF1 0.4939 bal 0.4647
+TEST E1 merge+weights | LR                                acc 0.5367 [0.517,0.556] macroF1 0.4812 bal 0.5874
+TEST E2 merge+weights+prior-adjust | LR                   acc 0.5943 [0.575,0.614] macroF1 0.5130 bal 0.5500
+TEST E0 baseline | LGBM                                   acc 0.6116 [0.592,0.631] macroF1 0.4859 bal 0.4457
+TEST E1 merge+weights | LGBM                              acc 0.5387 [0.519,0.558] macroF1 0.4763 bal 0.5746
+TEST E2 merge+weights+prior-adjust | LGBM                 acc 0.5721 [0.552,0.592] macroF1 0.4985 bal 0.5562
+TEST E3 oversample+BalancedRF | BRF                       acc 0.5427 [0.523,0.562] macroF1 0.4671 bal 0.4895
+DONE
