@@ -12,3 +12,4 @@
 [family] RANK BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=1: 0.6154±0.0124 F1 0.5399 bal 0.5062
 [family] RANK BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=0.3: 0.6151±0.0117 F1 0.5364 bal 0.5023
 [family] RANK BLEND CatBoost d4 lr.15+LR C=1: 0.6141±0.0122 F1 0.5390 bal 0.5045
+[family] WINNER CatBoost d4 lr.15 TEST acc 0.6257 CI [0.6063,0.6448] macroF1 0.5223 base 0.4359

@@ -1,0 +1,143 @@
+{
+ "mode": "family",
+ "winner": "CatBoost d4 lr.15",
+ "cv_table": [
+  {
+   "model": "CatBoost d4 lr.15",
+   "cv_acc_mean": 0.6170828545409808,
+   "cv_acc_std": 0.012694026579951683,
+   "macro_f1": 0.5467446610217434,
+   "bal_acc": 0.5144776735527979
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+LR C=0.3",
+   "cv_acc_mean": 0.6163778185332593,
+   "cv_acc_std": 0.012507859857430954,
+   "macro_f1": 0.5366529575350754,
+   "bal_acc": 0.4985150961494089
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+CatBoost d5 lr.1",
+   "cv_acc_mean": 0.6162776209283626,
+   "cv_acc_std": 0.014184570573468268,
+   "macro_f1": 0.5446634483245544,
+   "bal_acc": 0.5142621700219657
+  },
+  {
+   "model": "BLEND CatBoost d5 lr.1+LR C=0.3",
+   "cv_acc_mean": 0.6160757544625983,
+   "cv_acc_std": 0.012988295384388528,
+   "macro_f1": 0.5356710515258597,
+   "bal_acc": 0.4995809925181245
+  },
+  {
+   "model": "BLEND CatBoost d5 lr.1+LR C=1",
+   "cv_acc_mean": 0.6154713219234896,
+   "cv_acc_std": 0.012475373278249149,
+   "macro_f1": 0.5393824973952164,
+   "bal_acc": 0.505516781245714
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=1",
+   "cv_acc_mean": 0.6153706169889478,
+   "cv_acc_std": 0.012443456043604162,
+   "macro_f1": 0.5398507643326825,
+   "bal_acc": 0.506179276458431
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+CatBoost d5 lr.1+LR C=0.3",
+   "cv_acc_mean": 0.6150684514523579,
+   "cv_acc_std": 0.011737465212384616,
+   "macro_f1": 0.5363822811998593,
+   "bal_acc": 0.5022872597703639
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+LR C=1",
+   "cv_acc_mean": 0.6140614021069399,
+   "cv_acc_std": 0.01218918806836544,
+   "macro_f1": 0.5389951424841743,
+   "bal_acc": 0.5045105890767473
+  },
+  {
+   "model": "BLEND CatBoost d5 lr.1+LR C=1+LR C=0.3",
+   "cv_acc_mean": 0.6138600937037855,
+   "cv_acc_std": 0.013018684865537736,
+   "macro_f1": 0.5323627660255452,
+   "bal_acc": 0.49783654148198825
+  },
+  {
+   "model": "CatBoost d5 lr.1",
+   "cv_acc_mean": 0.613557674502373,
+   "cv_acc_std": 0.013388844808700002,
+   "macro_f1": 0.5404088937672353,
+   "bal_acc": 0.5097076656006652
+  },
+  {
+   "model": "BLEND CatBoost d4 lr.15+LR C=1+LR C=0.3",
+   "cv_acc_mean": 0.6121478561517524,
+   "cv_acc_std": 0.014100865282197957,
+   "macro_f1": 0.5324406012570878,
+   "bal_acc": 0.49671106274010196
+  },
+  {
+   "model": "BLEND LR C=1+LR C=0.3",
+   "cv_acc_mean": 0.606003637553555,
+   "cv_acc_std": 0.011536253610296818,
+   "macro_f1": 0.5171080033663715,
+   "bal_acc": 0.4851260996910122
+  },
+  {
+   "model": "LR C=1",
+   "cv_acc_mean": 0.605298652278798,
+   "cv_acc_std": 0.011512251960899889,
+   "macro_f1": 0.5244149025263399,
+   "bal_acc": 0.4967290688320885
+  },
+  {
+   "model": "LR C=0.3",
+   "cv_acc_mean": 0.6040900408654029,
+   "cv_acc_std": 0.010187291608928485,
+   "macro_f1": 0.5135668775238514,
+   "bal_acc": 0.47628038137521517
+  },
+  {
+   "model": "LGBM l15 lr.03 n250",
+   "cv_acc_mean": 0.5972398730661228,
+   "cv_acc_std": 0.007658118830937029,
+   "macro_f1": 0.4743581534805282,
+   "bal_acc": 0.4389160245072558
+  },
+  {
+   "model": "LGBM l8 lr.05 n150",
+   "cv_acc_mean": 0.5816296950187839,
+   "cv_acc_std": 0.006382079772335392,
+   "macro_f1": 0.4431116405700473,
+   "bal_acc": 0.40910498966769127
+  }
+ ],
+ "n_test": 2482,
+ "accuracy": 0.6257050765511684,
+ "ci95": [
+  0.606325484040545,
+  0.644787574354756
+ ],
+ "macro_f1": 0.5223350220802786,
+ "balanced_accuracy": 0.4853260351570376,
+ "majority_baseline": 0.43593875906526997,
+ "per_class_recall": {
+  "Chemical": 0.635,
+  "Civil/Geomatics": 0.6522988505747126,
+  "Electrical/Electronic": 0.25213675213675213,
+  "Industrial/Production": 0.7735674676524954,
+  "Mechanical/Aeronautical": 0.2754237288135593,
+  "Mechatronics/Automation": 0.3235294117647059
+ },
+ "support": {
+  "Chemical": 200,
+  "Civil/Geomatics": 696,
+  "Electrical/Electronic": 234,
+  "Industrial/Production": 1082,
+  "Mechanical/Aeronautical": 236,
+  "Mechatronics/Automation": 34
+ }
+}
