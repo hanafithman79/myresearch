@@ -1,0 +1,6 @@
+[C] Majority baseline: acc 0.4285±0.0002 F1 0.0310 balacc 0.0516 {}
+[C] Logistic regression: acc 0.6051±0.0073 F1 0.3325 balacc 0.2998 {'m__C': 1.0}
+[C] Random forest: acc 0.5721±0.0126 F1 0.2766 balacc 0.2380 {'m__max_features': 0.3, 'm__min_samples_leaf': 1}
+[C] HistGradientBoosting: acc 0.5011±0.0641 F1 0.2242 balacc 0.3105 {'m__learning_rate': 0.05, 'm__max_leaf_nodes': 8}
+[C] CatBoost: acc 0.6202±0.0113 F1 0.3564 balacc 0.3330 {'m__depth': 6, 'm__learning_rate': 0.15}
+[C] WINNER CatBoost  TEST acc 0.6238 CI [0.6044,0.6429] macroF1 0.3739
