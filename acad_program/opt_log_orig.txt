@@ -1,0 +1,15 @@
+[orig] LR C=0.3: CV acc 0.6011±0.0069
+[orig] LR C=1: CV acc 0.6027±0.0088
+[orig] LGBM l8 lr.05 n150: CV acc 0.5873±0.0084
+[orig] LGBM l15 lr.03 n250: CV acc 0.5991±0.0054
+[orig] CatBoost d4 lr.15: CV acc 0.6100±0.0099
+[orig] CatBoost d5 lr.1: CV acc 0.6119±0.0112
+[orig] RANK BLEND CatBoost d5 lr.1+CatBoost d4 lr.15+LR C=1: 0.6137±0.0109 F1 0.3785 bal 0.3603
+[orig] RANK BLEND CatBoost d5 lr.1+CatBoost d4 lr.15: 0.6127±0.0104 F1 0.3737 bal 0.3575
+[orig] RANK CatBoost d5 lr.1: 0.6119±0.0112 F1 0.3579 bal 0.3396
+[orig] RANK BLEND CatBoost d5 lr.1+LR C=0.3: 0.6118±0.0093 F1 0.3440 bal 0.3127
+[orig] RANK BLEND CatBoost d5 lr.1+CatBoost d4 lr.15+LR C=0.3: 0.6113±0.0095 F1 0.3581 bal 0.3331
+[orig] RANK BLEND CatBoost d4 lr.15+LR C=1: 0.6110±0.0114 F1 0.3782 bal 0.3568
+[orig] RANK BLEND CatBoost d5 lr.1+LR C=1: 0.6108±0.0088 F1 0.3744 bal 0.3525
+[orig] RANK CatBoost d4 lr.15: 0.6100±0.0099 F1 0.3790 bal 0.3638
+[orig] WINNER BLEND CatBoost d5 lr.1+CatBoost d4 lr.15+LR C=1 TEST acc 0.6118 CI [0.5923,0.6310] macroF1 0.4117 base 0.4285
